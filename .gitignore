@@ -10,3 +10,4 @@ dist
 # IDE
 .vscode
 .idea
+/src/generated/prisma
