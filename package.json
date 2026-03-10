@@ -4,7 +4,10 @@
   "description": "Subscription management API",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch --env-file=.env src/server.ts"
+    "dev": "tsx watch --env-file=.env src/server.ts",
+    "format": "biome format --write .",
+    "check": "biome check .",
+    "fix": "biome check . --write"
   },
   "repository": {
     "type": "git",
@@ -19,6 +22,7 @@
   },
   "homepage": "https://github.com/CristianBarbosa01/subscription-manager-api#readme",
   "devDependencies": {
+    "@biomejs/biome": "^2.4.6",
     "@types/node": "^25.4.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
